@@ -36,7 +36,7 @@
     </a>
     <br>
     <a 
-        href="docs/huawei/huawei_l2vpn_olt/huawei_l2vpn_kompella.md" 
+        href="docs/huawei/huawei_l2vpn_kompella/huawei_l2vpn_kompella.md" 
         type="submit"
         >MPLS/L2VPN (BGP Kompella) на коммтуторах Huawei
     </a>
